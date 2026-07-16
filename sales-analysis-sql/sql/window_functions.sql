@@ -38,3 +38,52 @@ sum(o.Quantity * p.Price) over(order by o.OrderDate) as Runningtotal
 from Orders o
 join Products p ON
 o.ProductID = p.ProductID;
+
+-- Q5 Compare each revenue with its previous revenue
+select o.OrderDate,
+(o.Quantity * p.Price) as Revenue,
+lag(o.Quantity * p.Price) over(order by o.OrderDate) as previousrevenue
+from Orders o JOIN
+Products p ON
+o.ProductID = p.ProductID;
+
+-- Q6 Compare each revenue with its next revenue
+select o.OrderDate,
+(o.Quantity * p.Price) as Revenue,
+lead(o.Quantity * p.Price) over(order by o.OrderDate) as nextrevenue
+from Orders o JOIN
+Products p ON
+o.ProductID = p.ProductID;
+
+-- Q7 Split customers into two spending groups
+select c.CustomerName,
+sum(o.Quantity * p.Price) as Totalspent,
+ntile(2) over(order by sum(o.Quantity * p.Price) desc) as spending_groups
+from Orders o JOIN
+Customers c ON
+o.CustomerID = c.CustomerID
+join Products p ON
+o.ProductID = p.ProductID
+group by c.CustomerName;
+
+-- Q8 Highest revenue order
+select o.OrderID,
+sum(o.Quantity * p.Price) as Revenue
+from Orders o JOIN
+Products p ON
+o.ProductID = p.ProductID
+group by o.OrderID
+order by Revenue DESC
+limit 1;
+
+-- Q9 Top three customers
+select c.CustomerName,
+sum(o.Quantity * p.Price) as Totalspent
+from Orders o JOIN
+Customers c ON
+o.CustomerID = c.CustomerID
+join Products p ON
+o.ProductID = p.ProductID
+group by c.CustomerName
+order by Totalspent DESC
+limit 3;
