@@ -1,3 +1,17 @@
+/*
+Project : Sales Data Analysis using SQL
+
+Database : SalesDB
+
+Description : Creates all database tables
+
+Skills :
+Primary Keys
+Foreign Keys
+Data Modelling
+
+*/
+
 CREATE TABLE Customers (
     CustomerID INT Primary KEY,
     CustomerName VARCHAR(100),

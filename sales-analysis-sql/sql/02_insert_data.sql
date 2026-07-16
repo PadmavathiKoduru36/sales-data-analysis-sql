@@ -1,3 +1,12 @@
+/*
+Description : Inserts data into tables
+
+Skills :
+Insert syntax and its error free handling
+
+*/
+
+
 INSERT INTO Customers VALUES
 (1,'Rahul','Hyderabad'),
 (2,'Priya','Bangalore'),

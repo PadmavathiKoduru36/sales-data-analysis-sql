@@ -1,3 +1,20 @@
+/*
+Description : CTEs, Window functions based queries
+
+Topics Covered : 
+CTEs
+WINDOW FUNCTIONS
+    INTEGER-BASED 
+        -ROW_NUMBER()
+        -RANK()
+        -DENSE_RANK()
+        -NTILE()
+LAG()
+LEAD()
+
+*/
+
+
 -- Q1 Show customers who spent more than 20000
 with customerspent as (
     select c.CustomerName,

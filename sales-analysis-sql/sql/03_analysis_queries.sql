@@ -1,3 +1,16 @@
+/*
+Description : Basic queries to extract data of SalesDB
+
+Topics covered :
+SELECT
+WHERE
+GROUP BY 
+ORDER BY
+AGGREGATE FUNCTIONS
+BASIC JOINS
+
+*/
+
 -- Q1 View all customers
 SELECT * from Customers;
 

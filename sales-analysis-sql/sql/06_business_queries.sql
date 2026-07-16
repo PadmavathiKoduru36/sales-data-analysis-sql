@@ -1,3 +1,9 @@
+/*
+
+Description : Business queries
+
+*/
+
 -- Q1 What is the total revenue generated
 select sum(o.Quantity * p.Price) as Totalrevenue
 from Orders o JOIN

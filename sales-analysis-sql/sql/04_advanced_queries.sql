@@ -1,3 +1,10 @@
+/*
+
+Description  : Advanced queries
+
+*/
+
+
 -- Q1 Which product generates highest revenue
 select p.ProductName,sum(p.Price * o.Quantity) as Revenue
 from Orders o 
