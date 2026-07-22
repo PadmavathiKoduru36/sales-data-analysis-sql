@@ -105,7 +105,7 @@ from Orders o
 JOIN Customers c 
 ON o.CustomerID = c.CustomerID
 join Products p 
-ON CASEo.ProductID = p.ProductID
+ON o.ProductID = p.ProductID
 group by c.CustomerName)t;
 
 -- Query 8: Monthly Revenue Ranking
