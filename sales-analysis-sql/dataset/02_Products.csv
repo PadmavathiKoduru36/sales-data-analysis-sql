@@ -1,6 +1,0 @@
-ProductID,ProductName,ProductCategory,Price
-(101,'Laptop','Electronics',55000),
-(102,'Mouse','Accessories',800),
-(103,'Keyboard','Accessories',1500),
-(104,'Monitor','Electronics',12000),
-(105,'Headphones','Accessories',2500)
